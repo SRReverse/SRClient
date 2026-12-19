@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Street racing</string>
+    <string name="appsflyer_key">KXnrWYUP9S5grwYcF73pJA</string>
+    <string name="base64_encoded_public_key">MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkGLwYGbuaVHuUMs4yzp9TAbARVTO/ChOhmszMFMeu+4hZzTMSCtlwu0I20xeNYzSVBtifc3CW1jgIuOeSeDLYTj1DrSZmO1AoAce1g8jcdMCP5wXMiXvoGIX+0GH5gTfJVM0Sq0ZM4VQ9P6j5QYfuW0rksy8AQMFZ7lgQaSh2BTdu9SO3QaV58hOiDz0vE4GdZm+fLZOUpSRjvPrGqFLgY78WAfTNFvykiHPJ4iCfOnDkg/oOutg4HjhyPdUnFftTyEo/7ONBKOhiPlGtAIgRgjtsSRZFC+mPLb6H0nk3SuXnMrbKd2FPODLEhhnlfl9RI5c1+F5bmbKf9zr0x85DQIDAQAB</string>
+    <string name="default_web_client_id">692047408623-4jhv1l9vk2tjp7t5uv9e41lov04jjul2.apps.googleusercontent.com</string>
+    <string name="firebase_database_url">https://drag-racing-8ccb3.firebaseio.com</string>
+    <string name="gcm_defaultSenderId">692047408623</string>
+    <string name="gms_app_id">503562589714</string>
+    <string name="google_api_key">AIzaSyA9nRouxQNq8wIHh51Cgcnhkz2U8ucypdw</string>
+    <string name="google_app_id">1:692047408623:android:14d1be8af72580fc</string>
+    <string name="google_crash_reporting_api_key">AIzaSyA9nRouxQNq8wIHh51Cgcnhkz2U8ucypdw</string>
+    <string name="google_storage_bucket">drag-racing-8ccb3.appspot.com</string>
+    <string name="messenger_send_button_text">Send</string>
+    <string name="ok_app_id">1247632896</string>
+    <string name="ok_app_key">CBAPFOFLEBABABABA</string>
+    <string name="ok_host">ok1247632896</string>
+    <string name="ok_redirect_url">okauth://ok1247632896</string>
+    <string name="project_id">drag-racing-8ccb3</string>
+    <string name="vk_api_version">5.60</string>
+</resources>

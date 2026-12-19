@@ -1,0 +1,381 @@
+
+Base.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+window_bg
+  rotate: false
+  xy: 1, 1450
+  size: 854, 578
+  split: 30, 30, 59, 44
+  orig: 854, 578
+  offset: 0, 0
+  index: -1
+window_error_bg
+  rotate: false
+  xy: 1, 872
+  size: 852, 576
+  split: 28, 28, 14, 42
+  orig: 852, 576
+  offset: 0, 0
+  index: -1
+window_error_title_bg
+  rotate: false
+  xy: 857, 1970
+  size: 796, 58
+  orig: 796, 58
+  offset: 0, 0
+  index: -1
+round_button_active
+  rotate: false
+  xy: 1, 637
+  size: 233, 233
+  orig: 233, 233
+  offset: 0, 0
+  index: -1
+round_button_disabled
+  rotate: false
+  xy: 857, 1735
+  size: 233, 233
+  orig: 233, 233
+  offset: 0, 0
+  index: -1
+round_button_normal
+  rotate: false
+  xy: 1, 402
+  size: 233, 233
+  orig: 233, 233
+  offset: 0, 0
+  index: -1
+text_button_normal_disabled
+  rotate: false
+  xy: 236, 749
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+text_button_normal_green_down
+  rotate: false
+  xy: 1092, 1847
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+text_button_normal_green_up
+  rotate: false
+  xy: 236, 626
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+text_button_normal_red_down
+  rotate: false
+  xy: 236, 503
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+text_button_normal_red_up
+  rotate: false
+  xy: 1092, 1724
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+text_button_normal_yellow_down
+  rotate: false
+  xy: 236, 380
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+button_EN
+  rotate: false
+  xy: 571, 717
+  size: 275, 153
+  orig: 275, 153
+  offset: 0, 0
+  index: -1
+button_EN_checked
+  rotate: false
+  xy: 571, 562
+  size: 275, 153
+  orig: 275, 153
+  offset: 0, 0
+  index: -1
+button_EN_disabled
+  rotate: false
+  xy: 571, 407
+  size: 275, 153
+  orig: 275, 153
+  offset: 0, 0
+  index: -1
+loading_circle_black
+  rotate: false
+  xy: 1427, 1768
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+loading_circle_white
+  rotate: false
+  xy: 857, 1533
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+text_button_normal_yellow_up
+  rotate: false
+  xy: 1059, 1601
+  size: 333, 121
+  orig: 333, 121
+  offset: 0, 0
+  index: -1
+flat_button
+  rotate: false
+  xy: 1059, 1485
+  size: 326, 114
+  orig: 326, 114
+  offset: 0, 0
+  index: -1
+flat_button_disabled
+  rotate: false
+  xy: 1655, 1914
+  size: 326, 114
+  orig: 326, 114
+  offset: 0, 0
+  index: -1
+flat_button_down
+  rotate: false
+  xy: 1629, 1798
+  size: 326, 114
+  orig: 326, 114
+  offset: 0, 0
+  index: -1
+round_button_line
+  rotate: false
+  xy: 1629, 1762
+  size: 310, 34
+  orig: 310, 34
+  offset: 0, 0
+  index: -1
+text_button_small_disabled
+  rotate: false
+  xy: 1, 279
+  size: 205, 121
+  orig: 205, 121
+  offset: 0, 0
+  index: -1
+button_RU
+  rotate: false
+  xy: 1, 124
+  size: 275, 153
+  orig: 275, 153
+  offset: 0, 0
+  index: -1
+button_RU_checked
+  rotate: false
+  xy: 278, 225
+  size: 275, 153
+  orig: 275, 153
+  offset: 0, 0
+  index: -1
+button_RU_disabled
+  rotate: false
+  xy: 278, 70
+  size: 275, 153
+  orig: 275, 153
+  offset: 0, 0
+  index: -1
+text_button_small_green_down
+  rotate: false
+  xy: 1, 1
+  size: 205, 121
+  orig: 205, 121
+  offset: 0, 0
+  index: -1
+round_button_line_down
+  rotate: false
+  xy: 571, 371
+  size: 310, 34
+  orig: 310, 34
+  offset: 0, 0
+  index: -1
+round_button_line_down_left
+  rotate: false
+  xy: 555, 335
+  size: 310, 34
+  orig: 310, 34
+  offset: 0, 0
+  index: -1
+round_button_line_left
+  rotate: false
+  xy: 555, 299
+  size: 310, 34
+  orig: 310, 34
+  offset: 0, 0
+  index: -1
+text_button_small_green_up
+  rotate: false
+  xy: 555, 176
+  size: 205, 121
+  orig: 205, 121
+  offset: 0, 0
+  index: -1
+text_button_small_yellow_down
+  rotate: false
+  xy: 555, 53
+  size: 205, 121
+  orig: 205, 121
+  offset: 0, 0
+  index: -1
+window_error_icon
+  rotate: false
+  xy: 762, 145
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+round_button_text_bg
+  rotate: false
+  xy: 208, 2
+  size: 251, 66
+  orig: 251, 66
+  offset: 0, 0
+  index: -1
+button_small_disabled
+  rotate: false
+  xy: 762, 49
+  size: 160, 94
+  orig: 160, 94
+  offset: 0, 0
+  index: -1
+button_small_green_down
+  rotate: false
+  xy: 857, 1437
+  size: 160, 94
+  orig: 160, 94
+  offset: 0, 0
+  index: -1
+text_button_small_yellow_up
+  rotate: false
+  xy: 855, 1314
+  size: 205, 121
+  orig: 205, 121
+  offset: 0, 0
+  index: -1
+button_small_green_up
+  rotate: false
+  xy: 855, 1218
+  size: 160, 94
+  orig: 160, 94
+  offset: 0, 0
+  index: -1
+button_small_yellow_down
+  rotate: false
+  xy: 855, 1122
+  size: 160, 94
+  orig: 160, 94
+  offset: 0, 0
+  index: -1
+button_small_yellow_up
+  rotate: false
+  xy: 855, 1026
+  size: 160, 94
+  orig: 160, 94
+  offset: 0, 0
+  index: -1
+window_close_button_disabled
+  rotate: false
+  xy: 855, 905
+  size: 103, 119
+  orig: 103, 119
+  offset: 0, 0
+  index: -1
+window_close_button_down
+  rotate: false
+  xy: 1062, 1364
+  size: 103, 119
+  orig: 103, 119
+  offset: 0, 0
+  index: -1
+window_close_button_up
+  rotate: false
+  xy: 1167, 1364
+  size: 103, 119
+  orig: 103, 119
+  offset: 0, 0
+  index: -1
+progress_line_active
+  rotate: false
+  xy: 1272, 1407
+  size: 121, 76
+  orig: 121, 76
+  offset: 0, 0
+  index: -1
+progress_line_inactive
+  rotate: false
+  xy: 1062, 1286
+  size: 121, 76
+  orig: 121, 76
+  offset: 0, 0
+  index: -1
+window_title_bg
+  rotate: false
+  xy: 1983, 1969
+  size: 59, 59
+  split: 19, 19, 1, 0
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+loading_shell
+  rotate: false
+  xy: 208, 71
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+loading_wheel
+  rotate: false
+  xy: 461, 17
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+window_message_bg_orange
+  rotate: false
+  xy: 960, 967
+  size: 41, 57
+  split: 16, 21, 16, 37
+  orig: 41, 57
+  offset: 0, 0
+  index: -1
+window_message_bg_red
+  rotate: false
+  xy: 1427, 1725
+  size: 42, 41
+  split: 19, 19, 19, 18
+  orig: 42, 41
+  offset: 0, 0
+  index: -1
+info_bg
+  rotate: false
+  xy: 1059, 1725
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+knob
+  rotate: false
+  xy: 1957, 1907
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+shading
+  rotate: false
+  xy: 1629, 1964
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
